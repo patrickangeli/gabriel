@@ -4,6 +4,7 @@ import {
   Phone, Mail, Instagram, Linkedin, Quote, FileText, ArrowRight,
   Building2, TreeDeciduous, Recycle, BookOpen, Mountain, Tractor, Factory
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // --- CONFIGURAÇÃO DA MARCA E LINKS ---
 const BRAND = {
@@ -864,6 +865,7 @@ export default function App() {
       {selectedService && (
         <ServiceModal service={selectedService} onClose={() => setSelectedService(null)} />
       )}
+      <Analytics />
     </div>
   );
 }
