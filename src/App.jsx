@@ -4,6 +4,7 @@ import {
   Phone, Mail, Instagram, Linkedin, Quote, FileText, ArrowRight,
   Building2, TreeDeciduous, Recycle, BookOpen, Mountain, Tractor, Factory
 } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // --- CONFIGURAÇÃO DA MARCA E LINKS ---
 const BRAND = {
@@ -793,7 +794,7 @@ export default function App() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-lato">Currículo Lattes</p>
-                      <p className="text-lg font-bold font-montserrat text-white">Acessar Currículo</p>
+                      <p className="text-lg font-bold font-montserrat text-white">Acessar Curr��culo</p>
                     </div>
                   </a>
                 </div>
@@ -864,6 +865,7 @@ export default function App() {
       {selectedService && (
         <ServiceModal service={selectedService} onClose={() => setSelectedService(null)} />
       )}
+      <SpeedInsights />
     </div>
   );
 }
