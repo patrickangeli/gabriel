@@ -19,9 +19,9 @@ const BRAND = {
   links: {
     whatsappDestino: "5534988563760", 
     whatsappLink: "https://wa.me/5534988563760",
-    linkedin: "https://www.linkedin.com/in-machado-5150b8149/",
+    linkedin: "https://www.linkedin.com/in/gabriel-machado-5150b8149/",
     lattes: "http://lattes.cnpq.br/9406112084689668",
-    instagram: "https://www.instagram.commachadomg/"
+    instagram: "https://www.instagram.com/gabrielmachadomg/"
   }
 };
 
