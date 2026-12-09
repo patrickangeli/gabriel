@@ -405,7 +405,7 @@ const AboutSection = () => (
           />
           <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm p-6 rounded-xl shadow-xl z-20 border-l-4 border-[#034C2C] transform transition-all duration-500 hover:-translate-y-1">
             <p className="text-[#034C2C] font-bold font-montserrat text-lg whitespace-nowrap">Gabriel de O. Machado</p>
-            <p className="text-[#1BA7A5] text-xs md:text-sm font-bold uppercase tracking-wide mt-1">ENG. AMBIENTAL, M.SC MEIO AMBIENTE E RECURSOS HÍDRICOS</p>
+            <p className="text-[#1BA7A5] text-xs md:text-sm font-bold uppercase tracking-wide mt-1">ENG. AMBIENTAL - D.SC RECURSOS HÍDRICOS E AMBIENTAIS</p>
           </div>
         </div>
         
